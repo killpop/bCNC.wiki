@@ -1,0 +1,1 @@
+Welcome to killpop's bCNC wiki!This should be just like the gcobos 4 axis version except that I went through and changed the extra axis from E to C 'cuz thats what my version of grbl calls it and bCNC was less work to change.
